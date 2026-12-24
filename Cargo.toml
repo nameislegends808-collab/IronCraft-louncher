@@ -21,3 +21,7 @@ panic = "abort"
 
 [profile.dev]
 opt-level = 1
+
+[[bin]]
+name = "ironcraft_launcher"
+path = "main.rs"
